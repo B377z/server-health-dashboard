@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Per-run text snapshots (generated each run — not worth tracking)
+reports/server_health_report_*.txt
+
+# Keep health_log.csv and dashboard.html tracked

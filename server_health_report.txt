@@ -1,0 +1,12 @@
+SERVER HEALTH REPORT
+====================
+Server Name: bellz-tech
+Current Time: 2026-06-16 12:31:28
+CPU Usage: 14.7%
+Available Memory: 17.59 GB
+Disk Usage: 54.4%
+Last Boot Time: 2026-06-13 11:52:11
+
+Overall Status: HEALTHY
+
+No warnings detected. Server health is good.
